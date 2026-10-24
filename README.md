@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Eric</h1>
 
 <p align="center">
-  Data Scientist and applied ML practitioner. Finishing the <strong>UBC Master of Data Science</strong> in June 2026.
+  Data Scientist and applied ML practitioner. Completed <strong>UBC Master of Data Science</strong> in June 2026.
 </p>
 
 <p align="center">
