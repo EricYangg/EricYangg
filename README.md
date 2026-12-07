@@ -27,7 +27,7 @@ Toronto-based DS/ML practitioner with industry experience in financial data (CIB
 
 ## Current focus
 
-- **MDS Capstone**: Ensemble of computer vision models for retail compliance detection, in partnership with an industry sponsor.
+- **Personal Projects**: Various projects focused around agents, MCP and other topics.
 
 ## What I work on
 
