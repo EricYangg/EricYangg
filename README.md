@@ -27,14 +27,15 @@ Toronto-based DS/ML practitioner with industry experience in financial data (CIB
 
 ## Current focus
 
-- **Personal Projects**: Various projects focused around agents, MCP and other topics.
+- **Personal projects**: Exploring LLM applications, AI agents and MCP, and data warehousing.
 
 ## What I work on
 
+- Data modeling and testing with dbt on BigQuery
 - Applied machine learning and computer vision
 - LLM-assisted classification and labeling workflows
-- End-to-end ML pipelines with reproducibility (Docker, CI/CD)
-- Data quality, ETL, and analytics for real business problems
+- Reproducible ML pipelines (Docker, GitHub Actions CI/CD)
+- Data quality and analytics for real business problems
 
 ## Tech stack
 
@@ -47,15 +48,26 @@ Toronto-based DS/ML practitioner with industry experience in financial data (CIB
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS">
   <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="GCP">
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau">
 </p>
 
 ## Featured projects
+
+### E-commerce dbt Warehouse on BigQuery
+
+dbt star schema on BigQuery: 5 staging views and 7 marts built from 8,080 synthetic Shopify-style order records, deduplicated to 8,000 unique orders, with line items and refunds aggregated per order to prevent revenue double-counting. 59 dbt tests run in GitHub Actions CI on every push, reconciling order subtotals to line items and monthly totals to the fact table. README includes the lineage graph and documented modeling decisions (guest checkout, UTC vs Toronto order dates, net revenue definition).
+
+[Repo](https://github.com/EricYangg/ecommerce-dbt)
+
+### Retail Compliance Image Recognition (UBC MDS Capstone with GOcxm)
+
+Three fine-tuned YOLO detectors for retail display compliance checks, reaching 92% to 98% F1 on 1,000+ annotated images, plus a Python consolidator that merges their outputs into one decision. Raised auto-approvals by 38% and cut manual reviews by 92% across 500+ demo submissions. Code is private under the partner agreement.
 
 ### Heart Failure Classification
 
@@ -65,7 +77,7 @@ End-to-end ML pipeline predicting heart failure risk from clinical data. **86% a
 
 ### Brain-Robot Interface (peer-reviewed publication)
 
-EEG-based real-time classification of directional thoughts to control a robot. Benchmarked Deep Learning CNNs (TensorFlow), XGBoost, and several Scikit-learn classifiers. **45% accuracy across 5 classes on real-time EEG**, well above the 20% random baseline given the noise floor of consumer-grade hardware.
+EEG-based real-time classification of directional thoughts to control a robot. Benchmarked Deep Learning CNNs (TensorFlow), XGBoost, and several Scikit-learn classifiers. **About 40% CNN validation accuracy across 5 classes (2x the 20% random baseline)**, given the noise floor of consumer-grade 8-channel EEG hardware.
 
 Published in *Sensors & Transducers*, Vol. 257, Issue 3, May 2022, pp. 30 to 37.
 
@@ -73,7 +85,7 @@ Published in *Sensors & Transducers*, Vol. 257, Issue 3, May 2022, pp. 30 to 37.
 
 ### USA Crime Tracker (MDS Data Visualization)
 
-Interactive R Shiny dashboard exploring historical crime trends across U.S. cities and states. Built as a 4-person team project for UBC MDS DSCI 532.
+Shiny for Python dashboard exploring historical crime trends across U.S. cities and states, with a Parquet data layer queried through Ibis and DuckDB, and a chat assistant built on the Claude API with a TF-IDF RAG knowledge base of crime data definitions. 4-person team project for UBC MDS.
 
 [Repo](https://github.com/UBC-MDS/DSCI-532_2026_13_usa-crime-tracker)
 
@@ -83,3 +95,9 @@ SpaceX Falcon 9 landing success prediction. Full pipeline including the SpaceX A
 
 [Repo](https://github.com/EricYangg/IBM-Applied-Data-Science-Capstone)
 
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=EricYangg&show_icons=true&hide_border=true" alt="Eric's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EricYangg&layout=compact&hide_border=true" alt="Top languages" />
+</p>
